@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExceptionHandling", "ExceptionHandling\ExceptionHandling.csproj", "{3225D429-3AD1-4565-909B-C2A1DB48932A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleUI", "ConsoleUI\ConsoleUI.csproj", "{A77B094E-2351-40D9-BFE7-9853E4FA57E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3225D429-3AD1-4565-909B-C2A1DB48932A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3225D429-3AD1-4565-909B-C2A1DB48932A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3225D429-3AD1-4565-909B-C2A1DB48932A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3225D429-3AD1-4565-909B-C2A1DB48932A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A77B094E-2351-40D9-BFE7-9853E4FA57E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A77B094E-2351-40D9-BFE7-9853E4FA57E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A77B094E-2351-40D9-BFE7-9853E4FA57E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A77B094E-2351-40D9-BFE7-9853E4FA57E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2941914C-6614-412A-92E5-4D3626BC437D}
+	EndGlobalSection
+EndGlobal

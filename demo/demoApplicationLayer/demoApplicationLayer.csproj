@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\demoDomainLayer\demoDomainLayer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Entities\Lease\Commands\DeleteTract\" />
+    <Folder Include="Entities\Lease\Commands\UpdateTract\" />
+    <Folder Include="Entities\Lease\EventHandlers\" />
+    <Folder Include="Entities\Lease\Queries\" />
+    <Folder Include="Entities\Tract\Commands\" />
+    <Folder Include="Entities\Tract\EventHandlers\" />
+    <Folder Include="Entities\Tract\Queries\" />
+    <Folder Include="FluentValidation\" />
+    <Folder Include="UseCases\Mediator\" />
+  </ItemGroup>
+
+</Project>

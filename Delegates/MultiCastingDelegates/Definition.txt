@@ -1,0 +1,13 @@
+﻿
+
+
+A multicast delegate is a delegate that has a reference to multiple functions 
+at the same time. When you invoke a multicast delegate, all the functions the 
+delegate is pointing to are invovled.
+
+Two Approaches:
+A]	Using different instances of same delegate and using '+' operator
+B]	Using one single instance and point to different functions using '+=' operators
+
+FIFO approach. Cant mix return types between the called methods and if done,
+only the last return type will be available when not 'void'

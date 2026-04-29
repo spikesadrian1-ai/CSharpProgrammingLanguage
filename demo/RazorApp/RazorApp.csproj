@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+  </PropertyGroup>
+
+    <!--<ProjectReference Include="..\..\WebAPI\WebAPI\WebAPI.csproj" />-->
+  <ItemGroup>
+    <ProjectReference Include="..\demoApplicationLayer\demoApplicationLayer.csproj" />
+    <ProjectReference Include="..\demoDomainLayer\demoDomainLayer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Pages\TractForms\" />
+  </ItemGroup>
+
+</Project>

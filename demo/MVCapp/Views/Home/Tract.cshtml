@@ -1,0 +1,94 @@
+﻿@* For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860 *@
+
+@addTagHelper *,Microsoft.AspNetCore.Mvc.TagHelpers
+@model TractBase 
+
+<h3>Component from MVC</h3>
+<br />
+<p>
+    Tract ID: @Model.Tract.TractId 
+
+    <label>
+        <input type="checkbox"
+               bind-value="@Model.Tract.isActive" />
+        &nbsp; Is Active
+    </label>
+    <br />
+    Is Active: @Model.Tract.isActive
+    <br />
+    Location: @Model.Tract.Location
+</p>
+
+<p>
+    Total Acreage: @Model.Tract.TotalAcreage.ToString()
+
+    Total Acreage: @Model.Tract.TotalAcreage.ToString()
+</p>
+
+
+<p>
+    <input type="number"
+           bind-value="@Model.Tract.TotalAcreage"
+           bind-value:event="oninput" />
+
+</p>
+
+<p>
+    <label>
+        <input type="radio"
+               value="1"
+               name="group"
+               checked="@(Model.selectedGroup == 1)"
+               onclick="()=>@Model.selectedGroup = 1" />1
+    </label>
+    <br />
+    @Model.selectedGroup
+</p>
+
+<p>
+    <select bind="selectedLeaseId">
+        @foreach (var item in Model.Tract.Leases)
+        {
+            <option value="@item.TractId">@item.LeaseId</option>
+        }
+    </select>
+    <br />
+    @Model.selectedLeaseId
+</p>
+
+<p>
+    <ul>
+        @foreach (var item in Model.Tract.Leases)
+        {
+            <li>@item.LeaseId, @item.TractId</li>
+        }
+    </ul>
+</p>
+
+<p>
+    <table class="table">
+        @foreach (var item in Model.Tract.Leases)
+        {
+            <tr>
+                <td>@item.TractLeaseConnectionId</td>
+                <td>@item.TractId</td>
+                <td>@item.LeaseId</td>
+                <td>@item.Location</td>
+                <td>
+                    <input type="text"
+                           bind-value="@item.TractId"
+                           bind-value:event="oninput" />
+                </td>
+                <td>
+                    <input type="text"
+                           class="form-control"
+                           bind-value="@item.LeaseId"
+                           bind-value:event="oninput" />
+                </td>
+            </tr>
+        }
+    </table>
+</p>
+
+
+
